@@ -20,6 +20,9 @@
 @media(max-width:900px){.workbench{grid-template-columns:1fr}.config-body{display:grid;grid-template-columns:1fr 1fr}.config-heading,.form-actions,.config-foot{grid-column:1/-1}.form-block:nth-child(odd){border-right:1px solid var(--line)}.hero{padding:24px 0}.double-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.container{width:calc(100% - 24px)}.topbar{height:auto;min-height:74px;flex-wrap:wrap;padding:12px 0;gap:10px}.top-meta{gap:6px}.top-meta .pill{display:none}.action{font-size:11px}.hero{padding:25px 0 20px}h1{letter-spacing:-1.2px}.workbench{gap:13px}.config-body{grid-template-columns:1fr}.form-block:nth-child(odd){border-right:0}.metrics{gap:8px}.metric{padding:17px 13px;min-height:115px}.metric-value{font-size:25px}.chart-card{padding:16px 14px}.double-grid{grid-template-columns:1fr}.chart-title-row{flex-wrap:wrap}.selection-card{grid-template-columns:1fr}.selection-grid{border-top:1px solid #e2ebe9;border-bottom:1px solid #e2ebe9;padding:10px 0}.part-list{flex-direction:column}.plot{aspect-ratio:1.25}.hero p{font-size:12px}}
 @media print{body{background:white}.top-meta,.form-actions,.tabs,.no-print,.footer{display:none!important}.container{width:100%}.topbar{border:0}.workbench{display:block}.config-panel{display:none}.panel{box-shadow:none;break-inside:avoid}.results{gap:9px}.chart-card{break-inside:avoid}.chart-actions{display:none}}
+
+.tool-credits{flex:0 0 100%;display:flex;flex-wrap:wrap;gap:18px 64px;background:#162d3d;color:#fff;border-radius:16px;padding:20px 24px;margin:6px 0 10px}
+.tool-credits strong{color:#f4c99f;font-size:11px;letter-spacing:.04em}.tool-credits p{margin:4px 0 0;font-size:15px;font-weight:650}
 </style>
 </head>
 <body>
@@ -92,7 +95,7 @@
     </div>
   </section>
 </main>
-<footer class="footer"><span>Luma · Herramienta didáctica para predimensionamiento de iluminación natural. Unidades SI.</span><span>Procesamiento local en tu navegador · Sin macros ni dependencias externas</span></footer>
+<footer class="footer"><div class="tool-credits"><div><strong>Créditos Originales</strong><p>© The Weidt Group 2011</p></div><div><strong>Autor de la Web</strong><p>Adolfo Sotto - Arquitecto</p></div></div><span>Luma · Herramienta didáctica para predimensionamiento de iluminación natural. Unidades SI.</span><span>Procesamiento local en tu navegador · Sin macros ni dependencias externas</span></footer>
 </div>
 <script>
 /* Motor fotométrico autocontenido: cielo cubierto CIE, integración de apertura y Longmore simplificado.

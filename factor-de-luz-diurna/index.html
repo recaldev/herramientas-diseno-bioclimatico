@@ -23,7 +23,19 @@
 
 .tool-credits{flex:0 0 100%;display:flex;flex-wrap:wrap;gap:18px 64px;background:#162d3d;color:#fff;border-radius:16px;padding:20px 24px;margin:6px 0 10px}
 .tool-credits strong{color:#f4c99f;font-size:11px;letter-spacing:.04em}.tool-credits p{margin:4px 0 0;font-size:15px;font-weight:650}
-.tool-credits .author-affiliation{font-size:13px;font-weight:400;line-height:1.5}.tool-credits a{display:inline-block;color:#d7e6e7;margin-top:4px;font-size:13px;overflow-wrap:anywhere;text-underline-offset:3px}</style>
+.tool-credits .author-affiliation{font-size:13px;font-weight:400;line-height:1.5}.tool-credits a{display:inline-block;color:#d7e6e7;margin-top:4px;font-size:13px;overflow-wrap:anywhere;text-underline-offset:3px}
+.bc-credits{background:#162d3d;color:#f6f8f6;border-top:3px solid #efa977;font:14px/1.5 Inter,"Segoe UI",Arial,sans-serif}
+.bc-credits-inner{max-width:1180px;margin:auto;padding:28px 24px 32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.bc-person{display:flex;align-items:center;gap:16px;min-width:0}.bc-person>div{min-width:0}
+.bc-person+.bc-person{padding-left:24px;border-left:1px solid #ffffff70}
+.bc-credits .credits-symbol{display:block;flex:none;width:68px;height:68px;object-fit:contain}
+.bc-credits p{margin:0}.bc-credits .bc-label{font-size:12px;font-weight:650;color:#f4c99f;margin:0 0 5px}
+.bc-credits h2{font:normal 1.75rem/1.15 Georgia,serif;letter-spacing:normal;color:inherit;margin:0 0 8px}
+.bc-credits h2 span{display:inline-block;font:400 1rem/1.5 "Segoe UI",sans-serif}
+.bc-credits a{display:inline-block;color:#d7e6e7;margin-top:4px;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.bc-notes{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid #ffffff40;padding-top:12px;color:#c4d3da;font-size:11px}
+@media(max-width:760px){.bc-credits-inner{grid-template-columns:minmax(0,1fr);padding:22px 16px;gap:16px}.bc-person+.bc-person{border-left:0;border-top:1px solid #ffffff70;padding:16px 0 0}.bc-person{gap:12px}.bc-credits .credits-symbol{width:52px;height:52px}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -95,7 +107,7 @@
     </div>
   </section>
 </main>
-<footer class="footer"><div class="tool-credits"><div><strong>Créditos Originales</strong><p>© The Weidt Group 2011</p></div><div><strong>Autor de la Web</strong><p>Adolfo Sotto - Arquitecto</p><p class="author-affiliation">Escuela de Arquitectura<br>Universidad del Valle, Cali - Colombia</p><a href="mailto:adolfo.sotto@correounivalle.edu.co">adolfo.sotto@correounivalle.edu.co</a></div></div><span>Luma · Herramienta didáctica para predimensionamiento de iluminación natural. Unidades SI.</span><span>Procesamiento local en tu navegador · Sin macros ni dependencias externas</span></footer>
+<footer class="bc-credits no-print"><div class="bc-credits-inner"><section class="bc-person"><div><p class="bc-label">Créditos Originales</p><h2>© The Weidt Group 2011</h2></div></section><section class="bc-person"><img class="credits-symbol" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii01NDAwMCAtNTQwMDAgMTMwODE1MCAxMjYwNTI1Ij48cmVjdCB3aWR0aD0iMTIwMDE1MCIgaGVpZ2h0PSIxMTUyNTI1IiBmaWxsPSIjZjAwIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTM4MTAwIDQ3NjI4KSByb3RhdGUoOTAuMCA0NTI0MzYuNSA0MTQzMzguMCkiIGQ9Ik0wIDAgSDQ1MjQzNi41IEE0NTI0MzYuNSA0MTQzMzguMCAwIDAgMSA0NTI0MzYuNSA4Mjg2NzYgSDAgWiIgZmlsbD0id2hpdGUiIHN0cm9rZT0iI2YwMCIgc3Ryb2tlLXdpZHRoPSIxOTA1MCIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyMzg0NiAzNDI4OTgpIHJvdGF0ZSgxODAuMCA0MzgxNTEuNSA0MDQ4MTMuNSkiIGQ9Ik00MzgxNTEuNSAwIEw4NzYzMDMgODA5NjI3IEgwIFoiIGZpbGw9IndoaXRlIiBzdHJva2U9IiNmMDAiIHN0cm9rZS13aWR0aD0iMTkwNTAiLz48L3N2Zz4=" width="76" height="76" alt="Símbolo de la Universidad del Valle"><div><p class="bc-label">Creador de la Versión Web</p><h2>Adolfo Sotto <span>- Arquitecto</span></h2><p class="author-affiliation">Escuela de Arquitectura<br>Universidad del Valle, Cali - Colombia</p><a href="mailto:adolfo.sotto@correounivalle.edu.co">adolfo.sotto@correounivalle.edu.co</a></div></section><div class="bc-notes"><span>Luma · Herramienta didáctica para predimensionamiento de iluminación natural. Unidades SI.</span><span>Procesamiento local en tu navegador · Sin macros ni dependencias externas</span></div></div></footer>
 </div>
 <script>
 /* Motor fotométrico autocontenido: cielo cubierto CIE, integración de apertura y Longmore simplificado.
